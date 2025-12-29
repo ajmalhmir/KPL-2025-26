@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Sports Hub Kehnu</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <!-- App Bar -->
+    <header class="app-header">
+      <div class="header-title">
+        <img src="images/logo.png" alt="Logo" class="header-logo">
+        Sports Hub Kehnu
+      </div>
+      <a href="https://wa.me/918899841923" target="_blank" style="color: var(--primary); font-size: 1.5rem;">
+        <ion-icon name="logo-whatsapp"></ion-icon>
+      </a>
+    </header>
+
+    <!-- Scrollable Content -->
+    <div class="content-scroll">
+
+      <!-- Slideshow -->
+      <div class="slideshow-container">
+        <div class="slider-wrapper">
+          <div class="slide">
+            <img src="images/1.jpeg" alt="Slide 1">
+          </div>
+          <div class="slide">
+            <img src="images/2.jpeg" alt="Slide 2">
+          </div>
+          <div class="slide">
+            <img src="images/4.jpeg" alt="Slide 3">
+          </div>
+          <div class="slide">
+            <img src="images/5.jpeg" alt="Slide 4">
+          </div>
+          <div class="slide">
+            <img src="images/6.jpeg" alt="Slide 5">
+          </div>
+        </div>
+        <!-- Manual Navigation Buttons -->
+        <a class="prev">&#10094;</a>
+        <a class="next">&#10095;</a>
+      </div>
+
+      <!-- KPL Section -->
+
+      <a href="kpl-seasons.html" class="game-card">
+        <div class="game-icon-box">🏏</div>
+        <div class="game-info">
+          <div class="game-title">Kehnu Premier League</div>
+          <div class="game-subtitle">View All Seasons</div>
+        </div>
+        <div class="game-action"><ion-icon name="chevron-forward-outline"></ion-icon></div>
+      </a>
+
+      <!-- Other Sports -->
+
+      <a href="kabaddi-seasons.html" class="game-card">
+        <div class="game-icon-box">🤼</div>
+        <div class="game-info">
+          <div class="game-title">Kabaddi</div>
+          <div class="game-subtitle">League + Knockout</div>
+        </div>
+        <div class="game-action"><ion-icon name="chevron-forward-outline"></ion-icon></div>
+      </a>
+
+      <a href="volleyball-seasons.html" class="game-card">
+        <div class="game-icon-box">🏐</div>
+        <div class="game-info">
+          <div class="game-title">Volleyball</div>
+          <div class="game-subtitle">Spike to Win</div>
+        </div>
+        <div class="game-action"><ion-icon name="chevron-forward-outline"></ion-icon></div>
+      </a>
+
+      <a href="carrom-seasons.html" class="game-card">
+        <div class="game-icon-box">🎯</div>
+        <div class="game-info">
+          <div class="game-title">Carrom</div>
+          <div class="game-subtitle">Singles & Doubles</div>
+        </div>
+        <div class="game-action"><ion-icon name="chevron-forward-outline"></ion-icon></div>
+      </a>
+
+      <a href="chess-seasons.html" class="game-card">
+        <div class="game-icon-box">♟️</div>
+        <div class="game-info">
+          <div class="game-title">Chess</div>
+          <div class="game-subtitle">Rapid / Blitz</div>
+        </div>
+        <div class="game-action"><ion-icon name="chevron-forward-outline"></ion-icon></div>
+      </a>
+
+      <!-- Spacer for bottom nav -->
+      <div style="height: 20px;"></div>
+
+    </div>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <a href="index.html" class="nav-item active">
+        <ion-icon name="home"></ion-icon>
+        <span>Home</span>
+      </a>
+      <a href="gallery.html" class="nav-item">
+        <ion-icon name="images-outline"></ion-icon>
+        <span>Gallery</span>
+      </a>
+      <a href="https://wa.me/918899841923" target="_blank" class="nav-item">
+        <ion-icon name="call-outline"></ion-icon>
+        <span>Contact</span>
+      </a>
+    </nav>
+
+  </div>
+
+  <script src="clear-history.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

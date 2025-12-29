@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Chess Seasons - Sports Hub Kehnu</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- App Bar -->
+        <header class="app-header">
+            <a href="index.html" style="color: var(--primary); font-size: 1.5rem;">
+                <ion-icon name="arrow-back-outline"></ion-icon>
+            </a>
+            <div class="header-title">
+                Chess Seasons
+            </div>
+            <a href="https://wa.me/918899841923" target="_blank" style="color: var(--primary); font-size: 1.5rem;">
+                <ion-icon name="logo-whatsapp"></ion-icon>
+            </a>
+        </header>
+
+        <!-- Scrollable Content -->
+        <div class="content-scroll">
+
+            <!-- Hero Banner -->
+            <div class="hero-banner">
+                <h2>♟️ Chess Tournament</h2>
+                <p>Select a season to view details</p>
+            </div>
+
+            <!-- Season Cards -->
+            <div class="section-header">
+                <span class="section-title">All Seasons</span>
+            </div>
+
+            <!-- Season 1 - Registration Open -->
+            <div class="game-card" id="season1Card" onclick="toggleRegistrationForm()"
+                style="border-left: 4px solid var(--primary); background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%); cursor: pointer;">
+                <div class="game-icon-box">♟️</div>
+                <div class="game-info">
+                    <div class="game-title">Chess – Season 1</div>
+                    <div class="game-subtitle">Rapid / Blitz</div>
+                    <div style="margin-top: 8px;">
+                        <span
+                            style="background: rgba(0, 255, 136, 0.2); color: var(--primary); padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 800;">
+                            ✓ Registration Open - Tap to Register
+                        </span>
+                    </div>
+                </div>
+                <div class="game-action"><ion-icon name="chevron-down-outline" id="chevronIcon"></ion-icon></div>
+            </div>
+
+            <!-- Registration Form for Season 1 -->
+            <div id="registrationFormContainer"
+                style="display: none; background: var(--surface); border-radius: 16px; padding: 20px; margin-bottom: 20px; border: 1px solid rgba(0, 255, 136, 0.1);">
+                <h3 style="margin-bottom: 15px; color: var(--primary); font-size: 1.1rem;">Register Your Team</h3>
+
+                <form id="registrationForm">
+                    <div class="form-group">
+                        <label class="form-label">Team Name</label>
+                        <input type="text" id="teamName" class="form-control" placeholder="Enter team name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Captain Name</label>
+                        <input type="text" id="captainName" class="form-control" placeholder="Enter captain name"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Captain Phone Number</label>
+                        <input type="tel" id="captainPhone" class="form-control" placeholder="Enter phone number"
+                            pattern="[0-9]{10}" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">
+                        <ion-icon name="logo-whatsapp" style="margin-right: 8px;"></ion-icon>
+                        Register via WhatsApp
+                    </button>
+                </form>
+            </div>
+
+            <!-- Season 2 - Locked -->
+            <div class="game-card" style="opacity: 0.5;">
+                <div class="game-icon-box" style="background: rgba(255, 255, 255, 0.05); color: #64748b;">🔒</div>
+                <div class="game-info">
+                    <div class="game-title">Chess – Season 2</div>
+                    <div class="game-subtitle">Coming Soon</div>
+                    <div style="margin-top: 8px;">
+                        <span
+                            style="background: rgba(100, 116, 139, 0.2); color: #64748b; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 800;">
+                            🔒 Locked
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spacer for bottom nav -->
+            <div style="height: 20px;"></div>
+
+        </div>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item">
+                <ion-icon name="home"></ion-icon>
+                <span>Home</span>
+            </a>
+            <a href="gallery.html" class="nav-item">
+                <ion-icon name="images-outline"></ion-icon>
+                <span>Gallery</span>
+            </a>
+            <a href="https://wa.me/918899841923" target="_blank" class="nav-item">
+                <ion-icon name="call-outline"></ion-icon>
+                <span>Contact</span>
+            </a>
+        </nav>
+
+    </div>
+
+    <script src="sports-registration.js"></script>
+
+</body>
+
+</html>

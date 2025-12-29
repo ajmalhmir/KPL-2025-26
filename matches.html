@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Matches - Sports Hub Kehnu</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- App Bar -->
+        <header class="app-header">
+            <div class="header-title">
+                <img src="images/logo.png" alt="Logo" class="header-logo">
+                Matches & Gallery
+            </div>
+            <a href="https://wa.me/918899841923" target="_blank" style="color: var(--primary); font-size: 1.5rem;">
+                <ion-icon name="logo-whatsapp"></ion-icon>
+            </a>
+        </header>
+
+        <!-- Scrollable Content -->
+        <div class="content-scroll">
+
+            <!-- Live Matches Section -->
+            <div class="section-header">
+                <span class="section-title">Live Matches</span>
+            </div>
+
+            <!-- Live Match Card 1 -->
+            <div class="live-match-card">
+                <div class="live-header">
+                    <span class="live-badge"><span class="blink-dot"></span> LIVE</span>
+                    <span class="match-tournament">KPL 2025-26 - Semi Final</span>
+                </div>
+                <div class="match-details">
+                    <div class="team">Kashmir Warrior</div>
+                    <div class="vs">VS</div>
+                    <div class="team">Kehnu Fighter</div>
+                </div>
+                <div class="match-status">Ongoing Match</div>
+            </div>
+
+            <!-- Live Match Card 2 -->
+            <div class="live-match-card">
+                <div class="live-header">
+                    <span class="live-badge"><span class="blink-dot"></span> LIVE</span>
+                    <span class="match-tournament">KPL Season 2 - Match 2</span>
+                </div>
+                <div class="match-details">
+                    <div class="team">Najar Club</div>
+                    <div class="vs">VS</div>
+                    <div class="team">Paswal Warrior</div>
+                </div>
+                <div class="match-status">Ongoing Match</div>
+            </div>
+
+            <!-- Gallery Section -->
+            <div class="section-header" style="margin-top: 30px;">
+                <span class="section-title">Gallery</span>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Gallery Items -->
+                <div class="gallery-item">
+                    <img src="images/1.jpeg" alt="Match Photo">
+                    <a href="images/1.jpeg" download class="download-btn"><ion-icon
+                            name="download-outline"></ion-icon></a>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/2.jpeg" alt="Match Photo">
+                    <a href="images/2.jpeg" download class="download-btn"><ion-icon
+                            name="download-outline"></ion-icon></a>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/4.jpeg" alt="Match Photo">
+                    <a href="images/4.jpeg" download class="download-btn"><ion-icon
+                            name="download-outline"></ion-icon></a>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/5.jpeg" alt="Match Photo">
+                    <a href="images/5.jpeg" download class="download-btn"><ion-icon
+                            name="download-outline"></ion-icon></a>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/6.jpeg" alt="Match Photo">
+                    <a href="images/6.jpeg" download class="download-btn"><ion-icon
+                            name="download-outline"></ion-icon></a>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/7.jpeg" alt="Match Photo">
+                    <a href="images/7.jpeg" download class="download-btn"><ion-icon
+                            name="download-outline"></ion-icon></a>
+                </div>
+            </div>
+
+            <!-- Spacer for bottom nav -->
+            <div style="height: 20px;"></div>
+
+        </div>
+
+        <!-- Bottom Navigation -->
+        <nav class="bottom-nav">
+            <a href="index.html" class="nav-item">
+                <ion-icon name="home-outline"></ion-icon>
+                <span>Home</span>
+            </a>
+            <a href="matches.html" class="nav-item active">
+                <ion-icon name="trophy"></ion-icon>
+                <span>Matches</span>
+            </a>
+            <a href="https://wa.me/918899841923" target="_blank" class="nav-item">
+                <ion-icon name="call-outline"></ion-icon>
+                <span>Contact</span>
+            </a>
+        </nav>
+
+    </div>
+
+</body>
+
+</html>

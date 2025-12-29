@@ -1,0 +1,12 @@
+﻿            // Create WhatsApp message with enhanced format
+            const message = ` *KEHNU PREMIER LEAGUE*\n` +
+                          `\n\n` +
+                          ` *SEASON 2 REGISTRATION*\n\n` +
+                          ` *Team Details:*\n` +
+                          `- Team Name: ${teamName}\n` +
+                          `- Captain: ${captainName}\n` +
+                          `- Contact: ${captainPhone}\n\n` +
+                          ` Visit: https://sportshubkehnu.online\n` +
+                          ` WhatsApp Group: https://chat.whatsapp.com/C0rq0V4Pp5dAMWJ3OnYCwB\n\n` +
+                          `\n` +
+                          `Sports Hub Kehnu`;

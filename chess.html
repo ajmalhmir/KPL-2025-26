@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Chess - Sports Hub Kehnu</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+  
+  <style>
+      .app-page-header {
+          display: flex;
+          align-items: center;
+          padding: 15px 20px;
+          background: var(--bg-app);
+          border-bottom: 1px solid rgba(255,255,255,0.05);
+          position: sticky;
+          top: 0;
+          z-index: 100;
+          justify-content: space-between;
+      }
+      .back-btn {
+          color: var(--text-main);
+          font-size: 1.5rem;
+          display: flex;
+          z-index: 101;
+      }
+      .page-title {
+          font-size: 1.2rem;
+          font-weight: 700;
+          position: absolute;
+          left: 50%;
+          transform: translateX(-50%);
+          width: max-content;
+      }
+      .hero-mini {
+          background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.8)), url('images/bg-generic.jpg');
+          background-size: cover;
+          height: 150px;
+          display: flex;
+          align-items: flex-end;
+          padding: 20px;
+          border-radius: 0 0 20px 20px;
+          margin-bottom: 20px;
+      }
+      .hero-mini h1 {
+          font-size: 1.8rem;
+          margin: 0;
+          color: white;
+          text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+      }
+  </style>
+</head>
+
+<body>
+
+  <div class="app-container">
+    
+    <!-- Page Header with Back Button -->
+    <div class="app-page-header">
+        <a href="index.html" class="back-btn"><ion-icon name="arrow-back-outline"></ion-icon></a>
+        <div class="page-title">Chess</div>
+        <!-- Spacer to balance -->
+        <div style="width: 24px;"></div>
+    </div>
+
+    <div class="content-scroll" style="margin-top: 0; padding-top: 0; padding-bottom: 100px;">
+        
+        <!-- Mini Hero -->
+        <div class="hero-mini">
+            <h1>♟️ Chess</h1>
+        </div>
+
+        <div style="padding: 0 20px;">
+            <p style="color: var(--text-muted); margin-bottom: 20px;">The Game of Minds.</p>
+            
+            <div class="section-header">
+                <span class="section-title">Details</span>
+            </div>
+
+            <div class="detail-table">
+                
+        <div class="detail-row">
+            <span class="detail-key">Format</span>
+            <span class="detail-val">Rapid / Blitz</span>
+        </div>
+        
+        <div class="detail-row">
+            <span class="detail-key">Entry Fee</span>
+            <span class="detail-val">₹200</span>
+        </div>
+        
+        <div class="detail-row">
+            <span class="detail-key">Winner Prize</span>
+            <span class="detail-val">Trophy + Cash</span>
+        </div>
+        
+        <div class="detail-row">
+            <span class="detail-key">Runner-Up</span>
+            <span class="detail-val">Trophy</span>
+        </div>
+        
+            </div>
+
+            <div class="section-header">
+                <span class="section-title">Registration</span>
+            </div>
+            
+            <div style="background: var(--surface); padding: 20px; border-radius: 16px; margin-bottom: 20px;">
+                <form id="registrationForm">
+                    <!-- Hidden Sport Field -->
+                    <div class="form-group" style="display:none;">
+                        <select id="sport" class="form-control" required>
+                        <option value="Chess" selected>Chess</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Team Name</label>
+                        <input type="text" id="teamName" class="form-control" placeholder="Ex: Royal Strikers" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Captain Name</label>
+                        <input type="text" id="captainName" class="form-control" placeholder="Enter Name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">WhatsApp Number</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="Ex: 9876543210" required>
+                    </div>
+
+                    <!-- Placeholder for layout, button is moved to sticky footer -->
+                    <div style="height: 10px;"></div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Footer Button -->
+    <div class="sticky-footer-container">
+        <button type="button" onclick="document.getElementById('submitBtnTrigger').click()" class="btn btn-primary btn-block">
+            Confirm Registration <ion-icon name="checkmark-circle-outline" style="margin-left:8px;"></ion-icon>
+        </button>
+    </div>
+    <!-- Hidden trigger for form submission -->
+    <button id="submitBtnTrigger" form="registrationForm" type="submit" style="display:none;"></button>
+  
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
