@@ -72,7 +72,7 @@ document.getElementById('registrationForm').addEventListener('submit', async fun
             '- Captain: ' + captainName + '\n' +
             '- Contact: ' + captainPhone + '\n\n' +
             '🌐 Visit: https://sportshubkehnu.online\n' +
-            '📱 WhatsApp Group: https://chat.whatsapp.com/C0rq0V4Pp5dAMWJ3OnYCwB\n\n' +
+            '📱 Join WhatsApp Group: https://chat.whatsapp.com/C0rq0V4Pp5dAMWJ3OnYCwB\n\n' +
             '━━━━━━━━━━━━━━━━━━━━\n' +
             'Sports Hub Kehnu';
 
