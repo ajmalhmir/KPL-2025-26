@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Ludo King Tournament - Sports Hub Kehnu</title>
+    <link rel="icon" type="image/png" href="images/logo.webp">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+
+    <style>
+        .app-page-header {
+            display: flex;
+            align-items: center;
+            padding: 15px 20px;
+            background: var(--bg-app);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            justify-content: space-between;
+        }
+
+        .back-btn {
+            color: var(--text-main);
+            font-size: 1.5rem;
+            display: flex;
+            z-index: 101;
+        }
+
+        .page-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: max-content;
+        }
+
+        .hero-mini {
+            background: linear-gradient(135deg, #FF3B3F 0%, #FFD93D 25%, #6BCB77 50%, #4D96FF 75%, #FF3B3F 100%);
+            background-size: 200% 200%;
+            animation: gradientShift 5s ease infinite;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            border-radius: 0 0 20px 20px;
+            margin-bottom: 20px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 30px rgba(255, 59, 63, 0.4);
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .hero-mini::before {
+            content: '';
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            width: 60px;
+            height: 60px;
+            background: #FF3B3F;
+            border-radius: 50%;
+            opacity: 0.3;
+        }
+
+        .hero-mini::after {
+            content: '';
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            width: 80px;
+            height: 80px;
+            background: #FFD93D;
+            border-radius: 50%;
+            opacity: 0.3;
+        }
+
+        .hero-mini h1 {
+            font-size: 2.2rem;
+            margin: 0;
+            color: white;
+            text-shadow: 0 3px 15px rgba(0, 0, 0, 0.6);
+            z-index: 1;
+            font-weight: 900;
+        }
+
+        .hero-mini p {
+            font-size: 1.1rem;
+            margin: 10px 0 0 0;
+            color: rgba(255, 255, 255, 0.95);
+            z-index: 1;
+            font-weight: 600;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Page Header with Back Button -->
+        <div class="app-page-header">
+            <a href="index.html" class="back-btn"><ion-icon name="arrow-back-outline"></ion-icon></a>
+            <div class="page-title">Ludo King Tournament</div>
+            <!-- Spacer to balance -->
+            <div style="width: 24px;"></div>
+        </div>
+
+        <div class="content-scroll" style="margin-top: 0; padding-top: 0; padding-bottom: 100px;">
+
+            <!-- Mini Hero -->
+            <div class="hero-mini">
+                <h1>🎲 Ludo King Tournament</h1>
+                <p>🏆 16 Teams Battle for Glory!</p>
+            </div>
+
+            <div style="padding: 0 20px;">
+                <div class="section-header">
+                    <span class="section-title">Team Registration</span>
+                </div>
+
+                <div style="background: var(--surface); padding: 20px; border-radius: 16px; margin-bottom: 20px;">
+                    <form id="registrationForm">
+
+                        <div class="form-group">
+                            <label class="form-label">Team Name</label>
+                            <input type="text" id="teamName" class="form-control" placeholder="Ex: Dice Masters"
+                                required>
+                        </div>
+
+                        <!-- Player 1 Details -->
+                        <div
+                            style="background: rgba(255, 59, 63, 0.1); padding: 15px; border-radius: 12px; margin-bottom: 15px; border-left: 4px solid #FF3B3F;">
+                            <h4 style="color: var(--text-main); font-size: 1rem; margin: 0 0 15px 0; font-weight: 700;">
+                                👤 Player 1 Details</h4>
+
+                            <div class="form-group">
+                                <label class="form-label">Player 1 Name</label>
+                                <input type="text" id="player1Name" class="form-control"
+                                    placeholder="Enter Player 1 Name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">Player 1 WhatsApp Number</label>
+                                <input type="tel" id="player1Phone" class="form-control" placeholder="Ex: 9876543210"
+                                    pattern="[0-9]{10}" required>
+                                <small
+                                    style="color: var(--text-muted); font-size: 0.85rem; margin-top: 5px; display: block;">Enter
+                                    10-digit mobile number</small>
+                            </div>
+                        </div>
+
+                        <!-- Player 2 Details -->
+                        <div
+                            style="background: rgba(255, 217, 61, 0.1); padding: 15px; border-radius: 12px; margin-bottom: 15px; border-left: 4px solid #FFD93D;">
+                            <h4 style="color: var(--text-main); font-size: 1rem; margin: 0 0 15px 0; font-weight: 700;">
+                                👤 Player 2 Details</h4>
+
+                            <div class="form-group">
+                                <label class="form-label">Player 2 Name</label>
+                                <input type="text" id="player2Name" class="form-control"
+                                    placeholder="Enter Player 2 Name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label">Player 2 WhatsApp Number</label>
+                                <input type="tel" id="player2Phone" class="form-control" placeholder="Ex: 9876543210"
+                                    pattern="[0-9]{10}" required>
+                                <small
+                                    style="color: var(--text-muted); font-size: 0.85rem; margin-top: 5px; display: block;">Enter
+                                    10-digit mobile number</small>
+                            </div>
+                        </div>
+
+                        <!-- Placeholder for layout, button is moved to sticky footer -->
+                        <div style="height: 10px;"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sticky Footer Button -->
+        <div class="sticky-footer-container">
+            <button type="button" onclick="document.getElementById('submitBtnTrigger').click()"
+                class="btn btn-primary btn-block">
+                Register Team <ion-icon name="checkmark-circle-outline" style="margin-left:8px;"></ion-icon>
+            </button>
+        </div>
+        <!-- Hidden trigger for form submission -->
+        <button id="submitBtnTrigger" form="registrationForm" type="submit" style="display:none;"></button>
+
+    </div>
+
+    <script src="ludo-king-registration.js"></script>
+</body>
+
+</html>

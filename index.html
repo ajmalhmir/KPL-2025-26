@@ -9,6 +9,14 @@
     content="Join Sports Hub Kehnu for exciting tournaments in Cricket (KPL), Kabaddi, Volleyball, Carrom, and Chess. Register your team now!">
   <link rel="icon" type="image/png" href="images/logo.webp">
 
+  <!-- PWA Meta Tags -->
+  <meta name="theme-color" content="#FF3B3F">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sports Hub">
+  <link rel="apple-touch-icon" href="images/icon-192.png">
+  <link rel="manifest" href="manifest.json">
+
   <!-- Open Graph Meta Tags for Social Media Sharing -->
   <meta property="og:title" content="Sports Hub Kehnu – Multi-Sport Tournaments">
   <meta property="og:description"
@@ -47,7 +55,8 @@
         <img src="images/logo.webp" alt="Logo" class="header-logo">
         Sports Hub Kehnu
       </div>
-      <a href="https://wa.me/918899841923" target="_blank" style="color: var(--primary); font-size: 1.5rem;">
+      <a href="https://wa.me/918899841923" target="_blank"
+        style="color: #ffffff; font-size: 1.5rem; z-index: 1; position: relative; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));">
         <ion-icon name="logo-whatsapp"></ion-icon>
       </a>
     </header>
@@ -55,29 +64,17 @@
     <!-- Scrollable Content -->
     <div class="content-scroll">
 
-      <!-- Slideshow -->
-      <div class="slideshow-container">
-        <div class="slider-wrapper">
-          <div class="slide">
-            <img src="images/1.webp" alt="Slide 1">
-          </div>
-          <div class="slide">
-            <img src="images/2.webp" alt="Slide 2">
-          </div>
-          <div class="slide">
-            <img src="images/4.webp" alt="Slide 3">
-          </div>
-          <div class="slide">
-            <img src="images/5.webp" alt="Slide 4">
-          </div>
-          <div class="slide">
-            <img src="images/6.webp" alt="Slide 5">
-          </div>
+      <!-- Ludo King Tournament - Featured -->
+      <a href="ludo-king.html" class="game-card"
+        style="background: linear-gradient(135deg, #f5af19 0%, #f12711 100%); border: 2px solid #ffd700; box-shadow: 0 4px 20px rgba(245, 175, 25, 0.4); margin-bottom: 20px;">
+        <div class="game-icon-box" style="background: rgba(255, 255, 255, 0.3); font-size: 2rem;">🎲</div>
+        <div class="game-info">
+          <div class="game-title" style="color: #fff; font-weight: 800; font-size: 1.1rem;">Ludo King Tournament</div>
+          <div class="game-subtitle" style="color: rgba(255, 255, 255, 0.95); font-weight: 600;">🔥 Register Now - 2
+            Players Team</div>
         </div>
-        <!-- Manual Navigation Buttons -->
-        <a class="prev">&#10094;</a>
-        <a class="next">&#10095;</a>
-      </div>
+        <div class="game-action" style="color: #fff;"><ion-icon name="chevron-forward-outline"></ion-icon></div>
+      </a>
 
       <!-- KPL Section -->
 
@@ -153,6 +150,7 @@
 
   <script src="clear-history.js"></script>
   <script src="script.js"></script>
+  <script src="pwa-install.js"></script>
 </body>
 
 </html>

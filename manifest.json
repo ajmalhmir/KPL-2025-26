@@ -1,0 +1,43 @@
+{
+  "name": "Sports Hub Kehnu",
+  "short_name": "Sports Hub",
+  "description": "Join exciting tournaments in Cricket (KPL), Kabaddi, Volleyball, Carrom, Chess, and Ludo King",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#FF3B3F",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/logo.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ],
+  "categories": [
+    "sports",
+    "games",
+    "entertainment"
+  ],
+  "screenshots": [
+    {
+      "src": "images/1.webp",
+      "sizes": "540x720",
+      "type": "image/webp"
+    }
+  ]
+}
