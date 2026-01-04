@@ -20,10 +20,8 @@ document.getElementById('registrationForm').addEventListener('submit', async fun
     e.preventDefault();
 
     const teamName = document.getElementById('teamName').value;
-    const player1Name = document.getElementById('player1Name').value;
-    const player1Phone = document.getElementById('player1Phone').value;
-    const player2Name = document.getElementById('player2Name').value;
-    const player2Phone = document.getElementById('player2Phone').value;
+    const captainName = document.getElementById('captainName').value;
+    const phone = document.getElementById('phone').value;
 
     const submitBtn = document.querySelector('.sticky-footer-container button');
     const originalBtnText = submitBtn.innerHTML;
@@ -40,10 +38,8 @@ document.getElementById('registrationForm').addEventListener('submit', async fun
             sport: "Ludo King",
             tournament: "Ludo King Tournament",
             teamName: teamName,
-            player1Name: player1Name,
-            player1Phone: player1Phone,
-            player2Name: player2Name,
-            player2Phone: player2Phone,
+            captainName: captainName,
+            phone: phone,
             status: "REGISTERED",
             timestamp: firebase.firestore.FieldValue.serverTimestamp()
         });
@@ -54,13 +50,9 @@ document.getElementById('registrationForm').addEventListener('submit', async fun
             '📋 *TEAM REGISTRATION*\n\n' +
             '🆔 *Registration ID:* ' + registrationId + '\n\n' +
             '👥 *Team Details:*\n' +
-            '- Team Name: ' + teamName + '\n\n' +
-            '👤 *Player 1:*\n' +
-            '- Name: ' + player1Name + '\n' +
-            '- Contact: ' + player1Phone + '\n\n' +
-            '👤 *Player 2:*\n' +
-            '- Name: ' + player2Name + '\n' +
-            '- Contact: ' + player2Phone + '\n\n' +
+            '- Team Name: ' + teamName + '\n' +
+            '- Captain Name: ' + captainName + '\n' +
+            '- Captain Phone: ' + phone + '\n\n' +
             '💰 *Entry Fee:* ₹200\n' +
             '🏆 *Winner Prize:* ₹1,200\n' +
             '🥈 *Runner Up:* ₹600\n\n' +
@@ -92,3 +84,4 @@ document.getElementById('registrationForm').addEventListener('submit', async fun
         submitBtn.innerHTML = originalBtnText;
     }
 });
+

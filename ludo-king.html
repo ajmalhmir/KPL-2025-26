@@ -145,75 +145,175 @@
                     <span class="section-title">Team Registration</span>
                 </div>
 
-                <div style="background: var(--surface); padding: 20px; border-radius: 16px; margin-bottom: 20px;">
-                    <form id="registrationForm">
+                <!-- Beautiful Form Container -->
+                <div
+                    style="background: linear-gradient(145deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.95) 100%); padding: 30px 25px; border-radius: 24px; margin-bottom: 20px; border: 2px solid rgba(255, 59, 63, 0.2); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3), 0 0 60px rgba(255, 59, 63, 0.1); position: relative; overflow: hidden;">
 
-                        <div class="form-group">
-                            <label class="form-label">Team Name</label>
-                            <input type="text" id="teamName" class="form-control" placeholder="Ex: Dice Masters"
-                                required>
-                        </div>
+                    <!-- Decorative Elements -->
+                    <div
+                        style="position: absolute; top: -50px; right: -50px; width: 150px; height: 150px; background: radial-gradient(circle, rgba(255, 59, 63, 0.15) 0%, transparent 70%); border-radius: 50%; pointer-events: none;">
+                    </div>
+                    <div
+                        style="position: absolute; bottom: -30px; left: -30px; width: 100px; height: 100px; background: radial-gradient(circle, rgba(255, 217, 61, 0.1) 0%, transparent 70%); border-radius: 50%; pointer-events: none;">
+                    </div>
 
-                        <!-- Player 1 Details -->
-                        <div
-                            style="background: rgba(255, 59, 63, 0.1); padding: 15px; border-radius: 12px; margin-bottom: 15px; border-left: 4px solid #FF3B3F;">
-                            <h4 style="color: var(--text-main); font-size: 1rem; margin: 0 0 15px 0; font-weight: 700;">
-                                👤 Player 1 Details</h4>
+                    <form id="registrationForm" style="position: relative; z-index: 1;">
 
-                            <div class="form-group">
-                                <label class="form-label">Player 1 Name</label>
-                                <input type="text" id="player1Name" class="form-control"
-                                    placeholder="Enter Player 1 Name" required>
-                            </div>
-
-                            <div class="form-group">
-                                <label class="form-label">Player 1 WhatsApp Number</label>
-                                <input type="tel" id="player1Phone" class="form-control" placeholder="Ex: 9876543210"
-                                    pattern="[0-9]{10}" required>
-                                <small
-                                    style="color: var(--text-muted); font-size: 0.85rem; margin-top: 5px; display: block;">Enter
-                                    10-digit mobile number</small>
+                        <!-- Team Name Field -->
+                        <div class="form-group" style="margin-bottom: 25px;">
+                            <label class="form-label"
+                                style="display: flex; align-items: center; gap: 8px; color: var(--primary); font-weight: 700; margin-bottom: 10px; font-size: 0.9rem;">
+                                <span
+                                    style="background: rgba(255, 59, 63, 0.15); padding: 6px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">👥</span>
+                                Team Name
+                            </label>
+                            <div style="position: relative;">
+                                <input type="text" id="teamName" class="form-control" placeholder="Enter your team name"
+                                    required
+                                    style="background: rgba(15, 23, 42, 0.8); border: 2px solid rgba(255, 59, 63, 0.2); padding: 16px 20px; border-radius: 16px; color: var(--text-main); font-family: var(--font-main); font-size: 1rem; width: 100%; outline: none; transition: all 0.3s ease; box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.3);">
                             </div>
                         </div>
 
-                        <!-- Player 2 Details -->
+                        <!-- Captain Name Field -->
+                        <div class="form-group" style="margin-bottom: 25px;">
+                            <label class="form-label"
+                                style="display: flex; align-items: center; gap: 8px; color: var(--primary); font-weight: 700; margin-bottom: 10px; font-size: 0.9rem;">
+                                <span
+                                    style="background: rgba(255, 59, 63, 0.15); padding: 6px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">⭐</span>
+                                Captain Name
+                            </label>
+                            <div style="position: relative;">
+                                <input type="text" id="captainName" class="form-control"
+                                    placeholder="Enter captain name" required
+                                    style="background: rgba(15, 23, 42, 0.8); border: 2px solid rgba(255, 59, 63, 0.2); padding: 16px 20px; border-radius: 16px; color: var(--text-main); font-family: var(--font-main); font-size: 1rem; width: 100%; outline: none; transition: all 0.3s ease; box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.3);">
+                            </div>
+                        </div>
+
+                        <!-- Phone Number Field -->
+                        <div class="form-group" style="margin-bottom: 25px;">
+                            <label class="form-label"
+                                style="display: flex; align-items: center; gap: 8px; color: var(--primary); font-weight: 700; margin-bottom: 10px; font-size: 0.9rem;">
+                                <span
+                                    style="background: rgba(255, 59, 63, 0.15); padding: 6px; border-radius: 8px; display: flex; align-items: center; justify-content: center;">📱</span>
+                                Captain Phone Number
+                            </label>
+                            <div style="position: relative;">
+                                <input type="tel" id="phone" class="form-control"
+                                    placeholder="Enter 10-digit phone number" pattern="[0-9]{10}" required
+                                    style="background: rgba(15, 23, 42, 0.8); border: 2px solid rgba(255, 59, 63, 0.2); padding: 16px 20px; border-radius: 16px; color: var(--text-main); font-family: var(--font-main); font-size: 1rem; width: 100%; outline: none; transition: all 0.3s ease; box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.3);">
+                            </div>
+                        </div>
+
+                        <!-- Info Box -->
                         <div
-                            style="background: rgba(255, 217, 61, 0.1); padding: 15px; border-radius: 12px; margin-bottom: 15px; border-left: 4px solid #FFD93D;">
-                            <h4 style="color: var(--text-main); font-size: 1rem; margin: 0 0 15px 0; font-weight: 700;">
-                                👤 Player 2 Details</h4>
-
-                            <div class="form-group">
-                                <label class="form-label">Player 2 Name</label>
-                                <input type="text" id="player2Name" class="form-control"
-                                    placeholder="Enter Player 2 Name" required>
-                            </div>
-
-                            <div class="form-group">
-                                <label class="form-label">Player 2 WhatsApp Number</label>
-                                <input type="tel" id="player2Phone" class="form-control" placeholder="Ex: 9876543210"
-                                    pattern="[0-9]{10}" required>
-                                <small
-                                    style="color: var(--text-muted); font-size: 0.85rem; margin-top: 5px; display: block;">Enter
-                                    10-digit mobile number</small>
-                            </div>
+                            style="background: rgba(255, 59, 63, 0.08); border-left: 4px solid #FF3B3F; padding: 15px; border-radius: 12px; margin-bottom: 20px;">
+                            <p style="color: var(--text-muted); font-size: 0.85rem; margin: 0; line-height: 1.6;">
+                                <strong style="color: #FF3B3F;">📋 Note:</strong> You'll receive a unique
+                                registration ID after submission. Keep it safe for future reference.
+                            </p>
                         </div>
 
                         <!-- Placeholder for layout, button is moved to sticky footer -->
                         <div style="height: 10px;"></div>
                     </form>
                 </div>
+
+                <!-- Features Section -->
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 20px;">
+                    <div
+                        style="background: rgba(30, 41, 59, 0.6); padding: 15px 10px; border-radius: 16px; text-align: center; border: 1px solid rgba(255, 59, 63, 0.1);">
+                        <div style="font-size: 1.5rem; margin-bottom: 5px;">⚡</div>
+                        <div style="font-size: 0.75rem; color: var(--text-muted);">Quick<br>Registration</div>
+                    </div>
+                    <div
+                        style="background: rgba(30, 41, 59, 0.6); padding: 15px 10px; border-radius: 16px; text-align: center; border: 1px solid rgba(255, 59, 63, 0.1);">
+                        <div style="font-size: 1.5rem; margin-bottom: 5px;">🎲</div>
+                        <div style="font-size: 0.75rem; color: var(--text-muted);">2 Player<br>Team</div>
+                    </div>
+                    <div
+                        style="background: rgba(30, 41, 59, 0.6); padding: 15px 10px; border-radius: 16px; text-align: center; border: 1px solid rgba(255, 59, 63, 0.1);">
+                        <div style="font-size: 1.5rem; margin-bottom: 5px;">💰</div>
+                        <div style="font-size: 0.75rem; color: var(--text-muted);">Cash<br>Prizes</div>
+                    </div>
+                </div>
             </div>
         </div>
 
-        <!-- Sticky Footer Button -->
-        <div class="sticky-footer-container">
-            <button type="button" onclick="document.getElementById('submitBtnTrigger').click()"
-                class="btn btn-primary btn-block">
-                Register Team <ion-icon name="checkmark-circle-outline" style="margin-left:8px;"></ion-icon>
-            </button>
-        </div>
-        <!-- Hidden trigger for form submission -->
-        <button id="submitBtnTrigger" form="registrationForm" type="submit" style="display:none;"></button>
+        <style>
+            @keyframes pulse {
+
+                0%,
+                100% {
+                    transform: scale(1);
+                    box-shadow: 0 8px 30px rgba(255, 59, 63, 0.4);
+                }
+
+                50% {
+                    transform: scale(1.05);
+                    box-shadow: 0 12px 40px rgba(255, 59, 63, 0.6);
+                }
+            }
+
+            /* Enhanced form input focus effects */
+            #registrationForm input:focus {
+                border-color: #FF3B3F !important;
+                background: rgba(15, 23, 42, 0.95) !important;
+                box-shadow: 0 0 0 4px rgba(255, 59, 63, 0.15), inset 0 2px 8px rgba(0, 0, 0, 0.3), 0 0 30px rgba(255, 59, 63, 0.2) !important;
+                transform: translateY(-2px);
+            }
+
+            /* Valid input styling */
+            #registrationForm input:valid {
+                border-color: rgba(255, 59, 63, 0.4) !important;
+            }
+
+            /* Placeholder styling */
+            #registrationForm input::placeholder {
+                color: rgba(148, 163, 184, 0.5);
+            }
+
+            /* Label icon hover effect */
+            .form-label span {
+                transition: all 0.3s ease;
+            }
+
+            .form-group:hover .form-label span {
+                transform: scale(1.1);
+                background: rgba(255, 59, 63, 0.25);
+            }
+        </style>
+    </div>
+
+    <!-- Sticky Footer Button -->
+    <div class="sticky-footer-container"
+        style="background: linear-gradient(180deg, rgba(15, 23, 42, 0.98) 0%, rgba(10, 15, 30, 0.99) 100%); backdrop-filter: blur(20px); border-top: 2px solid rgba(255, 59, 63, 0.2); box-shadow: 0 -8px 40px rgba(0, 0, 0, 0.4), 0 0 30px rgba(255, 59, 63, 0.1);">
+        <button type="button" onclick="document.getElementById('submitBtnTrigger').click()"
+            style="width: 100%; max-width: 500px; background: linear-gradient(135deg, #f5af19 0%, #f12711 100%); border: none; padding: 18px 30px; border-radius: 16px; font-size: 1.1rem; font-weight: 800; color: #000; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 6px 30px rgba(245, 175, 25, 0.5), 0 0 40px rgba(245, 175, 25, 0.2); display: flex; align-items: center; justify-content: center; gap: 10px; letter-spacing: 0.5px; position: relative; overflow: hidden;"
+            onmouseover="this.style.transform='translateY(-3px) scale(1.02)'; this.style.boxShadow='0 10px 40px rgba(245, 175, 25, 0.6), 0 0 60px rgba(245, 175, 25, 0.3)'"
+            onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 6px 30px rgba(245, 175, 25, 0.5), 0 0 40px rgba(245, 175, 25, 0.2)'"
+            onmousedown="this.style.transform='translateY(-1px) scale(0.98)'"
+            onmouseup="this.style.transform='translateY(-3px) scale(1.02)'">
+            <span style="font-size: 1.2rem; animation: bounce 2s infinite;">🎲</span>
+            <span>REGISTER NOW</span>
+            <ion-icon name="arrow-forward-circle" style="font-size: 1.5rem;"></ion-icon>
+        </button>
+    </div>
+    <!-- Hidden trigger for form submission -->
+    <button id="submitBtnTrigger" form="registrationForm" type="submit" style="display:none;"></button>
+
+    <style>
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-5px);
+            }
+        }
+    </style>
 
     </div>
 

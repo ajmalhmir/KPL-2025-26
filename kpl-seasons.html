@@ -66,51 +66,19 @@
                 <span class="section-title">All Seasons</span>
             </div>
 
-            <!-- Season 2 - Registration Open -->
-            <div class="game-card" id="season2Card" onclick="toggleRegistrationForm()"
-                style="border-left: 4px solid var(--primary); background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%); cursor: pointer;">
-                <div class="game-icon-box">🏏</div>
+            <!-- Season 2 - Completed -->
+            <div class="game-card" style="opacity: 0.7; border-left: 4px solid #64748b;">
+                <div class="game-icon-box" style="background: rgba(100, 116, 139, 0.2); color: #64748b;">🏆</div>
                 <div class="game-info">
-                    <div class="game-title">KPL – Season 2 (2025-26)</div>
+                    <div class="game-title" style="color: #94a3b8;">KPL – Season 2 (2025-26)</div>
                     <div class="game-subtitle">16 Teams • Knockout</div>
                     <div style="margin-top: 8px;">
                         <span
-                            style="background: rgba(0, 255, 136, 0.2); color: var(--primary); padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 800;">
-                            ✓ Registration Open - Tap to Register
+                            style="background: rgba(100, 116, 139, 0.2); color: #64748b; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 800;">
+                            ✓ Completed
                         </span>
                     </div>
                 </div>
-                <div class="game-action"><ion-icon name="chevron-down-outline" id="chevronIcon"></ion-icon></div>
-            </div>
-
-            <!-- Registration Form for Season 2 -->
-            <div id="registrationFormContainer"
-                style="display: none; background: var(--surface); border-radius: 16px; padding: 20px; margin-bottom: 20px; border: 1px solid rgba(0, 255, 136, 0.1);">
-                <h3 style="margin-bottom: 15px; color: var(--primary); font-size: 1.1rem;">Register Your Team</h3>
-
-                <form id="registrationForm">
-                    <div class="form-group">
-                        <label class="form-label">Team Name</label>
-                        <input type="text" id="teamName" class="form-control" placeholder="Enter team name" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="form-label">Captain Name</label>
-                        <input type="text" id="captainName" class="form-control" placeholder="Enter captain name"
-                            required>
-                    </div>
-
-                    <div class="form-group">
-                        <label class="form-label">Captain Phone Number</label>
-                        <input type="tel" id="captainPhone" class="form-control" placeholder="Enter phone number"
-                            pattern="[0-9]{10}" required>
-                    </div>
-
-                    <button type="submit" class="btn btn-primary btn-block">
-                        <ion-icon name="logo-whatsapp" style="margin-right: 8px;"></ion-icon>
-                        Register via WhatsApp
-                    </button>
-                </form>
             </div>
 
             <!-- Season 1 - Finals on 4th January (Yellow Highlight) -->
@@ -129,20 +97,22 @@
                 </div>
             </div>
 
-            <!-- Season 3 - Locked -->
-            <div class="game-card" style="opacity: 0.5;">
-                <div class="game-icon-box" style="background: rgba(255, 255, 255, 0.05); color: #64748b;">🔒</div>
+            <!-- Season 3 - Registration Open -->
+            <a href="kpl-season-3.html" class="game-card"
+                style="border-left: 4px solid var(--primary); background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%); cursor: pointer;">
+                <div class="game-icon-box">🏏</div>
                 <div class="game-info">
-                    <div class="game-title">KPL – Season 3</div>
-                    <div class="game-subtitle">Coming Soon</div>
+                    <div class="game-title">KPL – Season 3 (2025-26)</div>
+                    <div class="game-subtitle">16 Teams • Knockout</div>
                     <div style="margin-top: 8px;">
                         <span
-                            style="background: rgba(100, 116, 139, 0.2); color: #64748b; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 800;">
-                            🔒 Locked
+                            style="background: rgba(0, 255, 136, 0.2); color: var(--primary); padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 800;">
+                            ✓ Registration Open - Tap to Register
                         </span>
                     </div>
                 </div>
-            </div>
+                <div class="game-action"><ion-icon name="chevron-forward-outline"></ion-icon></div>
+            </a>
 
             <!-- Season 4 - Locked -->
             <div class="game-card" style="opacity: 0.5;">
